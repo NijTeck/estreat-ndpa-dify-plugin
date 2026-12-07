@@ -1,0 +1,13 @@
+identity:
+  name: lookup_ndpa_rights_and_lawful_bases
+  author: estreat
+  label:
+    en_US: NDPA Lawful Bases & Data Subject Rights
+description:
+  human:
+    en_US: Looks up Nigeria NDPA 2023 Section 25 lawful bases and Part IV (Sections 34 to 38) data subject rights.
+  llm: Returns Nigeria NDPA 2023 Section 25 lawful bases and Part IV data subject rights from bundled statutory JSON.
+parameters: []
+extra:
+  python:
+    source: tools/rights_and_bases.py

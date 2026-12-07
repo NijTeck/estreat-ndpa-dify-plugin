@@ -1,0 +1,16 @@
+identity:
+  author: estreat
+  name: estreat_ndpa
+  label:
+    en_US: Estreat NDPA 2023 & GAID 2025
+  description:
+    en_US: Offline deterministic reference tools for Nigeria's NDPA 2023 and NDPC GAID 2025 compliance framework.
+  icon: icon.png
+tools:
+  - tools/breach_deadline.yaml
+  - tools/car_checklist.yaml
+  - tools/car_deadline.yaml
+  - tools/rights_and_bases.yaml
+extra:
+  python:
+    source: provider/estreat_ndpa.py

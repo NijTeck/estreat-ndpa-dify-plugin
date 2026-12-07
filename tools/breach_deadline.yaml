@@ -1,0 +1,22 @@
+identity:
+  name: calculate_ndpa_breach_deadline
+  author: estreat
+  label:
+    en_US: Calculate 72-Hour NDPA Breach Deadline (WAT)
+description:
+  human:
+    en_US: Computes the exact NDPA 2023 Section 40 72-hour breach reporting deadline in West Africa Time (WAT, UTC+1).
+  llm: Computes the exact 72-hour Nigeria NDPA 2023 Section 40 breach notification deadline in Africa/Lagos (WAT) from an incident awareness ISO-8601 timestamp.
+parameters:
+  - name: awareness_timestamp
+    type: string
+    required: true
+    label:
+      en_US: Awareness Timestamp (ISO-8601)
+    human_description:
+      en_US: Date and time when the organisation became aware of the breach (e.g. 2026-12-07T09:30:00+01:00).
+    llm_description: ISO-8601 timestamp when the controller became aware of the personal data breach.
+    form: llm
+extra:
+  python:
+    source: tools/breach_deadline.py

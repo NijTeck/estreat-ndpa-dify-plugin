@@ -1,0 +1,22 @@
+identity:
+  name: get_gaid_schedule2_checklist
+  author: estreat
+  label:
+    en_US: GAID 2025 Schedule 2 CAR Checklist
+description:
+  human:
+    en_US: Returns Nigeria NDPC GAID 2025 Schedule 2 Compliance Audit Return (CAR) preparation domains and evidence expectations.
+  llm: Returns structured GAID 2025 Schedule 2 Compliance Audit Return domains, statutory references, and evidence checklists, optionally filtered by domain ID.
+parameters:
+  - name: domain
+    type: string
+    required: false
+    label:
+      en_US: Domain Filter (optional)
+    human_description:
+      en_US: Optional domain filter such as scope, governance, ropa, processors, breach, or dpco.
+    llm_description: Optional domain keyword to filter Schedule 2 checklist items.
+    form: llm
+extra:
+  python:
+    source: tools/car_checklist.py

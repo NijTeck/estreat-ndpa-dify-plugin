@@ -1,0 +1,31 @@
+identity:
+  name: check_car_filing_deadline
+  author: estreat
+  label:
+    en_US: Check NDPC CAR Filing Deadline
+description:
+  human:
+    en_US: Evaluates Nigeria GAID 2025 Article 10(7) to 10(9) Compliance Audit Return filing deadlines and DPCO handoff guidance.
+  llm: Determines Nigeria NDPC annual Compliance Audit Return (CAR) filing rules by incorporation date and DCPMI tier (UHL, EHL, or OHL).
+parameters:
+  - name: incorporation_date
+    type: string
+    required: true
+    label:
+      en_US: Incorporation Date (YYYY-MM-DD)
+    human_description:
+      en_US: Organisation establishment or incorporation date in YYYY-MM-DD format.
+    llm_description: Incorporation date of the Nigerian organisation (YYYY-MM-DD).
+    form: llm
+  - name: tier
+    type: string
+    required: true
+    label:
+      en_US: DCPMI Tier (UHL, EHL, or OHL)
+    human_description:
+      en_US: NDPC designation tier: UHL, EHL, or OHL.
+    llm_description: NDPC DCPMI tier (UHL, EHL, or OHL).
+    form: llm
+extra:
+  python:
+    source: tools/car_deadline.py
